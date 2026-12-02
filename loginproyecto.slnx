@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Capa Logica/Capa Logica.csproj" />
+  <Project Path="ClassLibrary1/CapaDatos.csproj" />
+  <Project Path="loginproyecto/loginproyecto.csproj" />
+</Solution>
